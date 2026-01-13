@@ -1,0 +1,17 @@
+D:\Hai\PptToVideoTool\PptToVideoTool\obj\Debug\net8.0\Interop.Microsoft.Office.Interop.PowerPoint.dll
+D:\Hai\PptToVideoTool\PptToVideoTool\obj\Debug\net8.0\PptToVideoTool.csproj.ResolveComReference.cache
+D:\Hai\PptToVideoTool\PptToVideoTool\obj\Debug\net8.0\PptToVideoTool.GeneratedMSBuildEditorConfig.editorconfig
+D:\Hai\PptToVideoTool\PptToVideoTool\obj\Debug\net8.0\PptToVideoTool.AssemblyInfoInputs.cache
+D:\Hai\PptToVideoTool\PptToVideoTool\obj\Debug\net8.0\PptToVideoTool.AssemblyInfo.cs
+D:\Hai\PptToVideoTool\PptToVideoTool\obj\Debug\net8.0\PptToVideoTool.csproj.CoreCompileInputs.cache
+D:\Hai\PptToVideoTool\PptToVideoTool\bin\Debug\net8.0\PptToVideoTool.exe
+D:\Hai\PptToVideoTool\PptToVideoTool\bin\Debug\net8.0\PptToVideoTool.deps.json
+D:\Hai\PptToVideoTool\PptToVideoTool\bin\Debug\net8.0\PptToVideoTool.runtimeconfig.json
+D:\Hai\PptToVideoTool\PptToVideoTool\bin\Debug\net8.0\PptToVideoTool.dll
+D:\Hai\PptToVideoTool\PptToVideoTool\bin\Debug\net8.0\PptToVideoTool.pdb
+D:\Hai\PptToVideoTool\PptToVideoTool\obj\Debug\net8.0\Interop.Microsoft.Office.Core.dll
+D:\Hai\PptToVideoTool\PptToVideoTool\obj\Debug\net8.0\PptToVideoTool.dll
+D:\Hai\PptToVideoTool\PptToVideoTool\obj\Debug\net8.0\refint\PptToVideoTool.dll
+D:\Hai\PptToVideoTool\PptToVideoTool\obj\Debug\net8.0\PptToVideoTool.pdb
+D:\Hai\PptToVideoTool\PptToVideoTool\obj\Debug\net8.0\PptToVideoTool.genruntimeconfig.cache
+D:\Hai\PptToVideoTool\PptToVideoTool\obj\Debug\net8.0\ref\PptToVideoTool.dll

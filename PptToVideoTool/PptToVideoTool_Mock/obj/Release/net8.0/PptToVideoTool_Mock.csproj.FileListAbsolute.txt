@@ -1,0 +1,14 @@
+/home/tuanlc/projects/backend/PptToVideoTool/PptToVideoTool_Mock/bin/Release/net8.0/PptToVideoTool_Mock
+/home/tuanlc/projects/backend/PptToVideoTool/PptToVideoTool_Mock/bin/Release/net8.0/PptToVideoTool_Mock.deps.json
+/home/tuanlc/projects/backend/PptToVideoTool/PptToVideoTool_Mock/bin/Release/net8.0/PptToVideoTool_Mock.runtimeconfig.json
+/home/tuanlc/projects/backend/PptToVideoTool/PptToVideoTool_Mock/bin/Release/net8.0/PptToVideoTool_Mock.dll
+/home/tuanlc/projects/backend/PptToVideoTool/PptToVideoTool_Mock/bin/Release/net8.0/PptToVideoTool_Mock.pdb
+/home/tuanlc/projects/backend/PptToVideoTool/PptToVideoTool_Mock/obj/Release/net8.0/PptToVideoTool_Mock.GeneratedMSBuildEditorConfig.editorconfig
+/home/tuanlc/projects/backend/PptToVideoTool/PptToVideoTool_Mock/obj/Release/net8.0/PptToVideoTool_Mock.AssemblyInfoInputs.cache
+/home/tuanlc/projects/backend/PptToVideoTool/PptToVideoTool_Mock/obj/Release/net8.0/PptToVideoTool_Mock.AssemblyInfo.cs
+/home/tuanlc/projects/backend/PptToVideoTool/PptToVideoTool_Mock/obj/Release/net8.0/PptToVideoTool_Mock.csproj.CoreCompileInputs.cache
+/home/tuanlc/projects/backend/PptToVideoTool/PptToVideoTool_Mock/obj/Release/net8.0/PptToVideoTool_Mock.dll
+/home/tuanlc/projects/backend/PptToVideoTool/PptToVideoTool_Mock/obj/Release/net8.0/refint/PptToVideoTool_Mock.dll
+/home/tuanlc/projects/backend/PptToVideoTool/PptToVideoTool_Mock/obj/Release/net8.0/PptToVideoTool_Mock.pdb
+/home/tuanlc/projects/backend/PptToVideoTool/PptToVideoTool_Mock/obj/Release/net8.0/PptToVideoTool_Mock.genruntimeconfig.cache
+/home/tuanlc/projects/backend/PptToVideoTool/PptToVideoTool_Mock/obj/Release/net8.0/ref/PptToVideoTool_Mock.dll
